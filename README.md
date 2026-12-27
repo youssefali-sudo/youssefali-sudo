@@ -9,7 +9,6 @@
     <img src="https://shields.io" alt="Status" />
     <img src="https://shields.io" alt="Location" />
   </p>
-
   <img src="https://unsplash.com" width="100%" alt="Developer Banner" />
 
 </div>
