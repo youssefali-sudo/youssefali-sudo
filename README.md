@@ -1,138 +1,150 @@
 <div align="center">
 
-  <a href="https://vercel.app">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+<img src="https://raw.githubusercontent.com/youssefali-sudo/youssefali-sudo/main/assets/profile-banner.svg" alt="Youssef Ali — Independent Builder" width="100%"/>
 
-  <p>
-    <img src="https://komarev.com" alt="Profile Views" />
-    <img src="https://shields.io" alt="Status" />
-    <img src="https://shields.io" alt="Location" />
-  </p>
-  <img src="https://unsplash.com" width="100%" alt="Developer Banner" />
+<br/>
+
+<a href="https://github.com/youssefali-sudo"><img src="https://img.shields.io/badge/GitHub-youssefali--sudo-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/youssefali-sudo?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-2563EB?style=for-the-badge&logo=github" /></a>
+<img src="https://komarev.com/ghpvc/?username=youssefali-sudo&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views"/>
+
+**Independent Builder · Product Engineering · Software & Systems**
+
+*Turning ambitious ideas into real, testable software — one layer at a time.*
 
 </div>
 
 ---
 
-### ⚡ ABOUT MY ENGINEERING WORK
+## About
 
-I architect and build **end-to-end digital ecosystems**—from scalable database schemas and custom video streaming protocols to high-speed web apps and native Android builds. My focus is turning complex product ideas into fast, production-ready platforms.
+I'm **Youssef Ali**, an independent builder working across software products, learning platforms, AI experiences, and operating-system engineering.
 
-- 🔭 **Currently Architecting:** **[EMP-LEARN](https://vercel.app)** (Multi-Product EdTech Ecosystem) & **[EMP-AI](https://vercel.app)** (Cross-Platform AI Assistant)
-- 🧠 **Core Expertise:** Full-Stack Web (`Next.js`), Native Mobile Wrappers (`Capacitor`), Edge Computing (`Cloudflare`), & Real-Time Databases (`Supabase`)
-- 🌐 **Live Portfolio:** [youssefaliportfolio.vercel.app](https://vercel.app)
+I care about the complete product: the interface people use, the services behind it, the data model, security boundaries, deployment, and the documentation that makes a project understandable to other engineers.
 
----
+My approach is practical: build in small verifiable steps, keep the architecture understandable, and never call a feature finished just because a screen or prototype exists.
 
-### 🚀 FLAGSHIP ECOSYSTEMS
+## What I'm building
 
 <table>
-  <tr>
-    <td width="68%" valign="top">
-      <h3>🎓 <a href="https://vercel.app">EMP-LEARN</a> — Multi-Product EdTech & LMS Ecosystem</h3>
-      <p>
-        An enterprise-grade educational infrastructure featuring multi-teacher workflows, strict role-based access control (RBAC), automated exam & essay grading (<code>emp-tests</code>), interactive digital e-book readers (<code>emp-book</code>), and a custom chunked video streaming protocol (<code>EMPPROC-VIDEO-PROTOCOL</code>).
-      </p>
-      <p>
-        <a href="https://vercel.app"><img src="https://shields.io" /></a>
-      </p>
-      <p>
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-      </p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="https://unsplash.com" width="220" alt="EMP-LEARN" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/youssefali-sudo/SUPY">SUPY OS</a>
+**Mobile operating-system engineering**
+
+A SUPY-branded phone and tablet OS project currently built around the Ubuntu Touch + Lomiri direction.
+
+- Board-independent core contracts
+- Capability and telephony foundations
+- App identity, trust and permission architecture
+- Arabic-first product experience
+
+<sub>Stage: engineering foundation · no bootable SUPY image or qualified device yet.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/youssefali-sudo/EMP-LEARN">EMP Learn</a>
+**Learning platform & education tools**
+
+An education-focused platform exploring teacher workflows, courses, student learning experiences, assessments, and digital content.
+
+- Student and instructor experiences
+- Course and lesson workflows
+- Assessment and progress concepts
+- Web product engineering
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/youssefali-sudo/EMP-AI">EMP AI</a>
+**AI assistant experience**
+
+A student-focused AI product direction for conversational learning and multilingual assistance.
+
+- Chat-oriented interface
+- Learning and study workflows
+- Knowledge and file-oriented experiences
+- Web and mobile product exploration
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/youssefali-sudo/EMPSPACE">EMPSPACE</a>
+**Community & social product**
+
+A separate product exploring community interaction and communication experiences.
+
+- Social feed concepts
+- User accounts and profiles
+- Messaging-oriented workflows
+- Responsive interface direction
+
+</td>
+</tr>
 </table>
 
-<table>
-  <tr>
-    <td width="68%" valign="top">
-      <h3>🤖 <a href="https://vercel.app">EMP-AI</a> — Cross-Platform AI Assistant (Web + Android)</h3>
-      <p>
-        A high-speed AI assistant engineered for both web and native Android (via Capacitor & GitHub Actions CI/CD). Equipped with dedicated Study Modes, audio transcription, knowledge-base integration, and edge routing via Cloudflare Workers.
-      </p>
-      <p>
-        <a href="https://vercel.app"><img src="https://shields.io" /></a>
-        <a href="https://github.com"><img src="https://shields.io" /></a>
-        <a href="https://github.com"><img src="https://shields.io" /></a>
-      </p>
-      <p>
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-        <img src="https://shields.io" />
-      </p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="https://unsplash.com" width="220" alt="EMP-AI" />
-    </td>
-  </tr>
-</table>
+### More projects
+
+- [Yalla Read](https://github.com/youssefali-sudo/Yalla-read) — digital reading and book discovery.
+- [Zaad](https://github.com/youssefali-sudo/zaad-islamic-platform) — an educational and utility platform.
+- [Portfolio source](https://github.com/youssefali-sudo/youssef_portfilio) — personal portfolio project.
 
 ---
 
-### 🛠️ MORE FEATURED PROJECTS
-
-| Project | Architecture & Purpose | Tech Stack & Activity |
-| :--- | :--- | :--- |
-| **[EMP-Space](https://github.com)** | Real-time social network & instant messaging platform | ![TypeScript](https://shields.io) ![Last Commit](https://shields.io) |
-| **[Yalla-read](https://github.com)** | Modern digital reading & content discovery platform | ![TypeScript](https://shields.io) ![Last Commit](https://shields.io) |
-| **[zaad-islamic-platform](https://github.com)** | Clean, accessible Islamic knowledge & utility web app | ![CSS3](https://shields.io) ![Last Commit](https://shields.io) |
-
----
-
-### ⚙️ TECH STACK & INFRASTRUCTURE
+## Engineering interests
 
 <div align="center">
 
-**Frontend & Cross-Platform Mobile**  
-![Next.js](https://shields.io)
-![React](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Capacitor](https://shields.io)
-![Android](https://shields.io)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=111827)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
 
-**Backend, Edge & Databases**  
-![Node.js](https://shields.io)
-![Cloudflare Workers](https://shields.io)
-![Supabase](https://shields.io)
-![PostgreSQL](https://shields.io)
-![REST API](https://shields.io)
+</div>
 
-**DevOps, CI/CD & Deployment**  
-![GitHub Actions](https://shields.io)
-![Vercel](https://shields.io)
-![Git](https://shields.io)
+**Areas I'm actively exploring**
+- Full-stack application architecture and database design
+- Linux-based mobile operating systems and platform integration
+- Application security, permission models, and secure service boundaries
+- AI-assisted learning products and practical automation
+- CI workflows, reproducible builds, and open-source collaboration
+
+## How I work
+
+- **Evidence first:** tests, build logs, and device validation matter.
+- **Security by design:** least privilege, explicit permissions, and safe defaults.
+- **Product thinking:** usability and accessibility are part of engineering.
+- **Incremental delivery:** small changes that can be reviewed and verified.
+- **Honest status:** prototypes, source implementations, and production features are clearly distinguished.
+
+## Explore
+
+<div align="center">
+
+<a href="https://github.com/youssefali-sudo?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/youssefali-sudo/SUPY"><img src="https://img.shields.io/badge/EXPLORE_SUPY_OS-0F172A?style=for-the-badge&logo=linux&logoColor=white" /></a>
+<a href="https://github.com/youssefali-sudo/EMP-LEARN"><img src="https://img.shields.io/badge/EXPLORE_EMP-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" /></a>
 
 </div>
 
 ---
 
-### 📊 GITHUB ANALYTICS & ACTIVITY
-
 <div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://herokuapp.com" />
-  <br/>
-  <img height="155" src="https://vercel.app" />
-</div>
 
----
+**Build boldly. Verify everything. Keep learning.**
 
-### 🌐 LET'S CONNECT & FOLLOW EMP
+<sub>Designed and maintained by Youssef Ali · GitHub: <a href="https://github.com/youssefali-sudo">@youssefali-sudo</a></sub>
 
-<div align="center">
-  <a href="https://vercel.app"><img src="https://shields.io" /></a>
-  <a href="https://github.com"><img src="https://shields.io" /></a>
-  <a href="https://instagram.com"><img src="https://shields.io" /></a>
-  <a href="https://youtube.com"><img src="https://shields.io" /></a>
 </div>
