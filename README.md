@@ -85,6 +85,31 @@ A separate product exploring community interaction and communication experiences
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/youssefali-sudo/SUPY-AI">SUPY AI</a>
+**Independent language-model research**
+
+A from-scratch model research project focused on bilingual Arabic/English data, local training, transparent evaluation, and a secure web-research layer.
+
+- Decoder-only Transformer architecture and tokenizer experiments
+- Reproducible CPU training from random initialization
+- C++ inference primitives and Rust intent-policy foundations
+- Arabic-first chat UI and cited web research
+
+<sub>Stage: early research · current ~3M-parameter experiments are synthetic-task baselines, not a production assistant; 1.8B target config is not trained weights.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**Research status**
+- Independent repository: <a href="https://github.com/youssefali-sudo/SUPY-AI">SUPY-AI</a>
+- Current work: data coverage, tokenizer quality, reproducible weights, and evaluation.
+- Local training does not require third-party pretrained model weights.
+
+</td>
+</tr>
 </table>
 
 ### More projects
