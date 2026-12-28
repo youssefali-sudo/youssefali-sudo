@@ -88,25 +88,38 @@ A separate product exploring community interaction and communication experiences
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/youssefali-sudo/SUPY-AI">SUPY AI</a>
-**Independent language-model research**
+### <a href="https://github.com/youssefali-sudo/SUPY-AI">⚡ SUPY AI</a>
+**Independent Language-Model Research · Core AI Initiative**
 
-A from-scratch model research project focused on bilingual Arabic/English data, local training, transparent evaluation, and a secure web-research layer.
+A from-scratch Arabic/English language-model research program: its own architecture, tokenizer experiments, training pipeline, evaluation, and inference foundations — designed to stand independently and potentially integrate with SUPY OS.
 
-- Decoder-only Transformer architecture and tokenizer experiments
-- Reproducible CPU training from random initialization
-- C++ inference primitives and Rust intent-policy foundations
-- Arabic-first chat UI and cited web research
+<div align="left">
 
-<sub>Stage: early research · current ~3M-parameter experiments are synthetic-task baselines, not a production assistant; 1.8B target config is not trained weights.</sub>
+<a href="https://github.com/youssefali-sudo/SUPY-AI"><img src="https://img.shields.io/badge/PROJECT-SUPY%20AI-00F5A0?style=for-the-badge&logo=github&logoColor=090A0F" alt="SUPY AI project"/></a>
+<a href="https://github.com/youssefali-sudo/SUPY-AI/stargazers"><img src="https://img.shields.io/github/stars/youssefali-sudo/SUPY-AI?style=for-the-badge&logo=github&color=7B2CBF" alt="GitHub stars"/></a>
+<a href="https://github.com/youssefali-sudo/SUPY-AI/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-GPL--3.0--or--later-00D9F5?style=for-the-badge&logo=gnu&logoColor=090A0F" alt="GPL license"/></a>
+<img src="https://img.shields.io/badge/FOCUS-AR%20%2B%20EN-FF2A6D?style=for-the-badge" alt="Arabic and English"/>
+
+</div>
+
+- **Model research:** decoder-only Transformer architecture and tokenizer experiments.
+- **Training:** reproducible experiments from random initialization, with explicit evaluation.
+- **Systems:** C++ inference primitives and Rust intent-policy foundations.
+- **Research tools:** Arabic-aware evaluation and an optional cited web-research layer.
+
+<sub><strong>Research status:</strong> early-stage. Current ~3M-parameter runs are narrow synthetic-task experiments, not a general assistant. The 10B configuration is an architecture blueprint only; no 10B weights have been trained or released.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**Research status**
-- Independent repository: <a href="https://github.com/youssefali-sudo/SUPY-AI">SUPY-AI</a>
-- Current work: data coverage, tokenizer quality, reproducible weights, and evaluation.
-- Local training does not require third-party pretrained model weights.
+**SUPY AI · Research roadmap**
+
+- [Open the source repository](https://github.com/youssefali-sudo/SUPY-AI)
+- [Read the model card](https://github.com/youssefali-sudo/SUPY-AI/blob/main/MODEL_CARD.md)
+- [Review the 10B architecture blueprint](https://github.com/youssefali-sudo/SUPY-AI/blob/main/docs/SUPY_10B_BLUEPRINT.md)
+- [Explore training and evaluation plans](https://github.com/youssefali-sudo/SUPY-AI/tree/main/docs)
+
+<sub>Built as an independent research effort — no third-party pretrained model weights are used as the foundation.</sub>
 
 </td>
 </tr>
