@@ -125,6 +125,21 @@ A from-scratch Arabic/English language-model research program: its own architect
 </tr>
 </table>
 
+### <a href="https://github.com/youssefali-sudo/GTA-EG">🇪🇬 GTA EG</a>
+**Egyptian Open-World Game · Real-World Geography**
+
+An open-world game project grounded in Egypt's real geography, with a staged plan for governorates, roads, the Nile, coastlines, landmarks, and streamed 3D regions.
+
+- WGS84 geographic foundation and auditable map-data pipeline
+- Unreal Engine 5 + Cesium integration planned
+- Coverage, licensing, and building-level accuracy tracked separately
+
+<sub>Stage: repository foundation · no playable build or complete Egypt map yet.</sub>
+
+<a href="https://github.com/youssefali-sudo/GTA-EG"><img src="https://img.shields.io/badge/GTA%20EG-Explore%20Project-C0392B?style=for-the-badge&logo=unrealengine&logoColor=white" alt="GTA EG project"/></a>
+
+---
+
 ### More projects
 
 - [Yalla Read](https://github.com/youssefali-sudo/Yalla-read) — digital reading and book discovery.
